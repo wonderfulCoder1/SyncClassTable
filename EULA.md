@@ -1,4 +1,4 @@
-# SyncClassTable End User License Agreement (EULA)
+# Entity Table Sync End User License Agreement (EULA)
 
 **Last Updated:** July 2026
 
@@ -6,7 +6,7 @@ Copyright © 2026 Li Zeng. All rights reserved.
 
 ## 1. License Grant
 
-SyncClassTable ("the Software") is licensed, not sold.
+Entity Table Sync ("the Software") is licensed, not sold.
 
 Subject to the terms of this Agreement, you are granted a non-exclusive, non-transferable, revocable license to install and use the Software for personal or commercial purposes.
 
