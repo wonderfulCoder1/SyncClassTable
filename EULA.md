@@ -1,6 +1,7 @@
 # Entity Table Sync End User License Agreement (EULA)
 
 **Last Updated:** July 2026
+Version 1.0
 
 Copyright © 2026 Li Zeng. All rights reserved.
 
@@ -48,4 +49,5 @@ The author reserves the right to modify this Agreement at any time. Continued us
 For questions regarding this Agreement, please contact:
 
 Email: 1928463781@qq.com
+
 GitHub: https://github.com/wonderfulCoder1
